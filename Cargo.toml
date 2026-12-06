@@ -1,0 +1,16 @@
+[package]
+name = "infrequent2standard"
+version = "0.1.0"
+edition = "2024"
+description = "Convert Cloudflare R2 objects in-place from STANDARD_IA (Infrequent Access) to STANDARD without download/upload round-trips"
+
+[dependencies]
+anyhow = "1"
+aws-sdk-s3 = "1"
+backon = { version = "1", features = ["tokio-sleep"] }
+clap = { version = "4", features = ["derive"] }
+dotenvy = "0.15"
+futures = "0.3"
+indicatif = "0.17"
+percent-encoding = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
